@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html>
+    <head> 
+        <tittle>QUIZ BIBLICO</tittle> 
+        <META name="description" content="um quiz interativo para aprender o evangelho">
+    </head>
+    <body>
+        <header>
+            <h1>Quiz interativo para Aprender o evangelho</h1>
+            <p>Teste Seus Conhecimentos no Evangelho e Veja Qual Pontuação Você Consegue Alcançar!</p>
+        </header>
+        <main>
+            <!--REGRAS E INTRODUÇAO-->
+            <section>
+               <h2>Principais Regras</h2> 
+               <p> <h1>Tempo limitado ⏳</h1>
+                    <strong>Cada questão</strong> deve ser respondida em até 30 segundos. Se o tempo acabar, a resposta é considerada <em>incorreta</em>.
+             </p>
+                <p><h1>Pontuação progressiva 🎯</h1>
+                    <strong>Respostas corretas valem pontos</strong>, mas quanto mais rápido o programador responder, <em>mais pontos ele ganha</em>.
+             </p>
+                <p><h1>Feedback imediato 💡</h1>
+                    <strong>Após cada resposta</strong>, o quiz deve mostrar se está certa ou errada, junto com uma <em>explicação rápida do porquê</em>.
+             </p>
+
+            </section>
+            <!--PERGUNTA 1;função de multipla escolha-->
+            <section>
+                <h2>Pergunta 01: Quem batizou Jesus no rio Jordão?</h2>
+                <form>
+                    <input type="radio" value="Pedro" id="p1a"
+                    name="pergunta1">
+                    <label for="p1a">Pedro</label> <br>
+
+                     <input type="radio" value="João Batista" id="p1b"
+                    name="pergunta1">
+                    <label for="p1b">João Batista</label> <br>
+
+                    <input type="radio" value="Paulo" id="p1c"
+                    name="pergunta1">
+                    <label for="p1c">Paulo</label> <br>
+
+                    <input type="radio" value="Moises" id="p1d"
+                    name="pergunta1">
+                    <label for="p1d">Moises</label> <br>
+                </form>
+            </section>
+            <!--PERGUNTA 2;texto-->
+            <section>
+                <h2>Jesus Foi Tentado Por __ Dias No Deserto.</h2>
+                 <form><input type="text" id="p2" name="Pergunta2" placeholder="Digite o Numero de Dias...">
+                </form>
+            </section>
+            <!--PERGUNTA 3; Função senha.-->
+            <section>
+                <h2>Escreva um exemplo de senha forte:
+                </h2>
+                <form>
+                    <input type="password" id="p3" name="pergunta3" placeholder="Digite Uma Senha...">
+                </form>
+            </section>
+            <!--PERGUNTA 4; Função Calendario-->
+            <section>
+                <h2> Em que Ano Aconteceu A Reforma Protestante:</h2>
+                <form>
+                    <input type="date" id="p4" name="pergunta4">
+                </form>
+            </section>
+            <!--PERGUNTA 5; Função Seleção Multipla-->
+            <section>
+                <h2>Quem escreveu a maioria das cartas (epístolas) do Novo Testamento?</h2>
+                <form >
+                    <input type="checkbox" id="p5a" name="pergunta5"
+                    value="Paulo">
+                    <label for="p5a">Paulo</label><br>
+                   
+                    <input type="checkbox" id="p5b" name="pergunta5"
+                    value="João">
+                    <label for="p5b">João</label><br>
+                   
+                    <input type="checkbox" id="p5c" name="pergunta5"
+                    value="Pedro">
+                    <label for="p5c">Pedro</label><br>
+                   
+                    <input type="checkbox" id="p5d" name="pergunta5"
+                    value="Lucas">
+                    <label for="p5d">Lucas</label><br>
+                 </form>
+            </section>
+            <!--PERGUNTA 6; Upload De Arquivos -->
+            <section>
+                <h2>Realize o Upload Da Sua Ultima Foto No Culto.</h2>
+                <form>
+                    <input type="file" id="p6" name="Pergunta6">
+                </form>
+            </section>
+            <!--PERGUNTA 7; Função Menu Suspenso-->
+            <section>
+                <h2>Selecione Quem era o Contador de Impostos, Antes de ser Discipulo</h2>
+                <form >
+                    <select name="Pergunta7" id="p7">
+                        <option value="João Batista">João Batista</option>
+                        <option value="Pedro">Pedro</option>
+                        <option value="Mateus">Mateus</option>
+                        <option value="Tomé">Tomé</option>
+                    </select>
+                </form>
+            </section>
+            <!--PERGUNTA 8; Inserir Imagem-->
+            <section>
+                <h2>Descreva o Acontecimento a Seguir:</h2>
+                    <figure>
+                        <img src="" alt=""><br>
+                    </figure>
+                <input type="text" name="pergunta8" id="p8">
+            </section>
+            <!-- Tabela de Pontuação -->
+             <section>
+                <h2>Tabela De Pontuação</h2>
+            <table border="2">
+                <tr>
+                    <td>0-2</td>
+                    <td> Não Desista!</td>
+                </tr>
+                <tr>
+                    <td>3-4</td>
+                    <td>Você Ainda Precisa Melhorar</td>
+                </tr>
+            </table>
+             </section>
+            <!-- Lista De Respostas -->
+             <section>
+                <h2>Verifique Suas Respostas:</h2>
+            <details>
+                <summary>Clique Aqui Para Ver As Respostas!</summary>
+                <ol>
+                    <li>João Batista</li>
+                    <li>40 Dias</li>
+                    <li>vito2233</li>
+                    <li>31/10/1517</li>
+                    <li>Paulo</li>
+                    <li>O Arquivo deve Estar em (.jpg)</li>
+                    <li>Matheus</li>
+                    <Li>Pedro A ter Com Jesus Sobre As Águas</Li>
+                </ol>
+            </details>
+             </section>
+        </main>
+        <footer></footer>   
+     </body>
+</html>
